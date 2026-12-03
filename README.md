@@ -3,4 +3,4 @@ Renovating a dedicated server room to centralize and support all home technology
 
 ## System Architecture
 
-![System Architecture](docs/architecture.drawio.svg)
+![System Architecture](docs/server_room.drawio.svg)
